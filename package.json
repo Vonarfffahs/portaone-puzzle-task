@@ -1,0 +1,14 @@
+{
+  "name": "portaone",
+  "version": "1.0.0",
+  "description": "portaone test task",
+  "main": "puzzle-test-task.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node puzzle-test-task.js"
+  },
+  "keywords": [],
+  "author": "vonarffahs",
+  "license": "ISC",
+  "type": "module"
+}
